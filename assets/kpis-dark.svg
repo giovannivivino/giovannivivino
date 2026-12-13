@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="120" viewBox="0 0 856 120" role="img" aria-label="84 dbt models over 38 sources; ~2 days saved each week per analyst; 50+ KPI definitions set with the ExCo; 200+ Tableau dashboards across 4 sectors; 2,000+ users behind row-level security">
+<rect x="0.5" y="0.5" width="163" height="119" rx="12" fill="#1d1a2b" stroke="#2f2b41"/>
+<text x="16" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#a99bf5">84</text>
+<text x="16" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#ecebf7">dbt models</text>
+<text x="16" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#a5a2c4">over 38 sources</text>
+<rect x="173.5" y="0.5" width="163" height="119" rx="12" fill="#1d1a2b" stroke="#2f2b41"/>
+<text x="189" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#a99bf5">~2 days</text>
+<text x="189" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#ecebf7">saved each week</text>
+<text x="189" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#a5a2c4">per analyst</text>
+<rect x="346.5" y="0.5" width="163" height="119" rx="12" fill="#1d1a2b" stroke="#2f2b41"/>
+<text x="362" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#a99bf5">50+</text>
+<text x="362" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#ecebf7">KPI definitions</text>
+<text x="362" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#a5a2c4">set with the ExCo</text>
+<rect x="519.5" y="0.5" width="163" height="119" rx="12" fill="#1d1a2b" stroke="#2f2b41"/>
+<text x="535" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#a99bf5">200+</text>
+<text x="535" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#ecebf7">Tableau dashboards</text>
+<text x="535" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#a5a2c4">across 4 sectors</text>
+<rect x="692.5" y="0.5" width="163" height="119" rx="12" fill="#1d1a2b" stroke="#2f2b41"/>
+<text x="708" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#a99bf5">2,000+</text>
+<text x="708" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#ecebf7">users behind</text>
+<text x="708" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#a5a2c4">row-level security</text>
+</svg>
