@@ -1,6 +1,6 @@
 ## Giovanni Vivino
 
-**Business Intelligence Engineer** · Turin, Italy
+**Business Intelligence Engineer** · Turin, Italy · Remote
 
 I build the data products finance and leadership use to run the business. Models in dbt on Databricks, checks on the data, Tableau on top.
 
@@ -36,13 +36,10 @@ Data modelling · ETL/ELT · Data quality · KPI design · Dashboard design syst
 
 ### In numbers
 
-| | |
-|---:|:---|
-| **84** | dbt models in one finance pipeline, over 38 sources |
-| **~2 days** | a week handed back to each analyst who built the reports by hand |
-| **50+** | KPI definitions set with the CFO, CMO and ExCo |
-| **200+** | Tableau dashboards, across HR, finance, public administration and pharma |
-| **2,000+** | users behind automated row-level security |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kpis-dark.svg">
+  <img src="assets/kpis-light.svg" width="100%" alt="84 dbt models over 38 sources. About 2 days saved each week per analyst. 50+ KPI definitions set with the ExCo. 200+ Tableau dashboards across 4 sectors. 2,000+ users behind row-level security.">
+</picture>
 
 ### Off the clock
 
