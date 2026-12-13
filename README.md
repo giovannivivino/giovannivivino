@@ -46,6 +46,8 @@ Data modelling · ETL/ELT · Data quality · KPI design · Dashboard design syst
 
 A home server defined in Git, and a Vinted deal scanner where two DeepSeek models check the photos and rank the offers. [Case study →](https://giovannivivino.com/projects/homelab/)
 
+[![vinted-deal-scanner](https://img.shields.io/badge/repo-vinted--deal--scanner-5B4BD6?style=flat-square&logo=github&logoColor=white)](https://github.com/giovannivivino/vinted-deal-scanner)
+
 ---
 
 [![Website](https://img.shields.io/badge/giovannivivino.com-111111?style=flat-square)](https://giovannivivino.com)
