@@ -42,10 +42,6 @@ Data modelling · ETL/ELT · Data quality · KPI design · Dashboard design syst
   <img src="assets/kpis-light.svg" width="100%" alt="84 dbt models over 38 sources. About 2 days saved each week per analyst. 50+ KPI definitions set with the ExCo. 200+ Tableau dashboards across 4 sectors. 2,000+ users behind row-level security.">
 </picture>
 
-### Off the clock
-
-A home server defined in Git, and a deal scanner where two DeepSeek models check the photos and rank the offers. [Case study →](https://giovannivivino.com/projects/homelab/)
-
 ---
 
 [![Website](https://img.shields.io/badge/giovannivivino.com-111111?style=flat-square)](https://giovannivivino.com)
